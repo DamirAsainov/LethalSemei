@@ -1,0 +1,27 @@
+newmtl Tile_1_0__Tile_1.obj_Default__623_vis
+    Ns 0.000000
+    Kd 1.000000 1.000000 1.000000
+    Ks 1.000000 1.000000 1.000000
+
+    map_Kd D:\3d\Taraz_AulieAta_270321\Taraz_AulieAta_270321\Productions\Taraz_AulieAta_270321_obj\Data\Tile_1\Tile_1_0.jpg
+
+newmtl Tile_2_0__Tile_2.obj_Default__623_vis
+    Ns 0.000000
+    Kd 1.000000 1.000000 1.000000
+    Ks 1.000000 1.000000 1.000000
+
+    map_Kd D:\3d\Taraz_AulieAta_270321\Taraz_AulieAta_270321\Productions\Taraz_AulieAta_270321_obj\Data\Tile_2\Tile_2_0.jpg
+
+newmtl Tile_3_0__Tile_3.obj_Default__623_vis
+    Ns 0.000000
+    Kd 1.000000 1.000000 1.000000
+    Ks 1.000000 1.000000 1.000000
+
+    map_Kd D:\3d\Taraz_AulieAta_270321\Taraz_AulieAta_270321\Productions\Taraz_AulieAta_270321_obj\Data\Tile_3\Tile_3_0.jpg
+
+newmtl Tile_4_0__Tile_4.obj_Default__623_vis
+    Ns 0.000000
+    Kd 1.000000 1.000000 1.000000
+    Ks 1.000000 1.000000 1.000000
+
+    map_Kd D:\3d\Taraz_AulieAta_270321\Taraz_AulieAta_270321\Productions\Taraz_AulieAta_270321_obj\Data\Tile_4\Tile_4_0.jpg

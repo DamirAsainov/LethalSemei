@@ -28,6 +28,6 @@ public class Babaltas : EnemyBase
     private void Update()
     {
         
-        rootNode.Evaluate();
+        rootNode?.Evaluate();
     }
 }

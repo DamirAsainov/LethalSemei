@@ -1,10 +1,10 @@
-using System;
+﻿using System;
 using System.Collections;
-using Cinemachine;
+
 using UnityEngine;
 using Random = UnityEngine.Random;
 
-public class FirstPersonController : MonoBehaviour, IDieable
+public class FirstPersonController : MonoBehaviour, IDieable, IRecoilReceiver
 {
     public bool canMove = true;
     public bool IsSprinting => canSprint && Input.GetKey(sprintKey);
@@ -36,7 +36,7 @@ public class FirstPersonController : MonoBehaviour, IDieable
 
 
     [Header("Look Parameters")] [SerializeField]
-    public CinemachineVirtualCamera playerCamera;
+    public Unity.Cinemachine.CinemachineVirtualCamera playerCamera;
 
     [SerializeField, Range(0, 10)] private float lookSpeedX = 2.0f;
     [SerializeField, Range(0, 10)] private float lookSpeedY = 2.0f;
@@ -178,7 +178,15 @@ public class FirstPersonController : MonoBehaviour, IDieable
         rotationX -= Input.GetAxis("Mouse Y") * lookSpeedY;
         rotationX = Mathf.Clamp(rotationX, -upperLookLimit, lowerLookLimit);
         headTarget.localPosition = Vector3.Slerp(headTarget.localPosition, new Vector3(0, rotationX / -15, 4f), Time.deltaTime * 50);
-        playerCamera.transform.localRotation = Quaternion.Slerp(playerCamera.transform.localRotation, Quaternion.Euler(rotationX + currentRecoil.y, 0, 0), Time.deltaTime * 50);
+        // Отдача оружия: временное смещение взгляда, после очереди плавно возвращается
+        if (Time.time - lastRecoilKickTime > recoilReturnDelay)
+        {
+            float k = 1f - Mathf.Exp(-recoilReturnSpeed * Time.deltaTime);
+            recoilPitch = Mathf.Lerp(recoilPitch, 0f, k);
+            recoilYaw = Mathf.Lerp(recoilYaw, 0f, k);
+        }
+        float pitch = Mathf.Clamp(rotationX + currentRecoil.y + recoilPitch, -upperLookLimit, lowerLookLimit);
+        playerCamera.transform.localRotation = Quaternion.Slerp(playerCamera.transform.localRotation, Quaternion.Euler(pitch, recoilYaw, 0), Time.deltaTime * 50);
         transform.rotation *= Quaternion.Euler(0, Input.GetAxis("Mouse X") * lookSpeedX, 0);
     }
 
@@ -361,6 +369,24 @@ public class FirstPersonController : MonoBehaviour, IDieable
         targetRecoil += new Vector3(recoilX, recoilY, 0);
 
         currentRecoil = Vector3.MoveTowards(currentRecoil, targetRecoil, Time.deltaTime * gunData.a_recoilSpeed);
+    }
+
+    [Header("Weapon Recoil Return")]
+    [SerializeField] private float recoilReturnSpeed = 7f;   // как быстро камера возвращается
+    [SerializeField] private float recoilReturnDelay = 0.12f; // пауза после выстрела перед возвратом
+    [SerializeField] private float maxRecoilPitch = 25f;
+    private float recoilPitch;
+    private float recoilYaw;
+    private float lastRecoilKickTime;
+
+    public Transform AimTransform => playerCamera != null ? playerCamera.transform : null;
+
+    /// <summary>Уводит взгляд вверх (pitchUp, градусы) и вбок (yaw). После очереди камера сама возвращается на место.</summary>
+    public void AddRecoilKick(float pitchUp, float yaw)
+    {
+        recoilPitch = Mathf.Max(recoilPitch - pitchUp, -maxRecoilPitch);
+        recoilYaw = Mathf.Clamp(recoilYaw + yaw, -maxRecoilPitch * 0.5f, maxRecoilPitch * 0.5f);
+        lastRecoilKickTime = Time.time;
     }
 
     public void ResetRecoil(GunData gunData)

@@ -1,4 +1,4 @@
-using System;
+﻿using System;
 using System.Collections.Generic;
 using ItemSystem;
 using Unity.VisualScripting;
@@ -16,6 +16,7 @@ public class PlayerInventory : MonoBehaviour
     [SerializeField] private Transform itemHolder;
     [SerializeField] private GameObject rightHand;
     [SerializeField] private TwoBoneIKConstraint rightHandRig;
+    public TwoBoneIKConstraint RightHandRig => rightHandRig;
     [SerializeField] private LayerMask pickableLayer;
     
     [Space(10)]
