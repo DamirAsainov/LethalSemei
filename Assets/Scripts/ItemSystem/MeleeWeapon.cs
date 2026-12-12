@@ -15,11 +15,6 @@ public class MeleeWeapon : Item
     private bool alreadyAttacked;
     
 
-    public MeleeWeapon(ItemSO itemSO, bool active, Rigidbody rb, CharacterAnimController anim, bool isInteractive) : base(itemSO, rb, anim, isInteractive)
-    {
-        this.active = active;
-    }
-
     public override void SetActive(bool state)
     {
         base.SetActive(active);
@@ -47,6 +42,7 @@ public class MeleeWeapon : Item
     public override void Update()
     {
         base.Update();
+        if (!IsHeldLocally) return;
         if (!active)
         {
             return;

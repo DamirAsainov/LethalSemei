@@ -53,11 +53,22 @@ namespace UpdatedSpawner
 
                 Debug.Log("Спавним: " + selectedItem.prefab.name + " за $" + selectedItem.price);
 
-                GameObject obj = ObjectPooler.Instance.SpawnFromPool(selectedItem.prefab.name, spawnPoint.position, spawnPoint.rotation);
-                
+                // Глубина зоны в этой точке: чем ближе к центру, тем радиоактивнее предмет.
+                float depth = spawnPoint.TryGetComponent(out LootSpawnPoint lootPoint) ? lootPoint.radiationDepth : -1f;
+
+                GameObject obj = ObjectPooler.Instance.SpawnFromPool(
+                    selectedItem.prefab.name, spawnPoint.position, spawnPoint.rotation,
+                    spawned =>
+                    {
+                        if (spawned.TryGetComponent(out ItemSystem.Item lootItem))
+                            lootItem.spawnDepth = depth;
+                    });
+
                 if (obj == null)
                 {
-                    Debug.LogError("Объект из пула не найден: " + selectedItem.prefab.name);
+                    Debug.LogError("Объект из пула не найден или пул пуст: " + selectedItem.prefab.name);
+                    // Точка уже взята из списка, а предмета нет: цену не списываем.
+                    continue;
                 }
 
                 ApplyVisualEffect(obj, selectedItem.rarity);

@@ -92,12 +92,6 @@ public class AK47Item : Item
     private Vector3 rightTargetLocalPos;
     private Quaternion rightTargetLocalRot;
 
-    // Нужен Unity: без конструктора без параметров не срабатывают значения полей по умолчанию
-    public AK47Item() : base(null, null, null, true) { }
-
-    public AK47Item(ItemSO itemSO, Rigidbody rb, CharacterAnimController anim, bool isInteractable)
-        : base(itemSO, rb, anim, isInteractable) { }
-
     private void Awake()
     {
         if (visual != null)
@@ -157,7 +151,7 @@ public class AK47Item : Item
 
     public override void Update()
     {
-        if (equipped && aimTransform != null)
+        if (equipped && aimTransform != null && IsHeldLocally)
         {
             HandleInput();
         }

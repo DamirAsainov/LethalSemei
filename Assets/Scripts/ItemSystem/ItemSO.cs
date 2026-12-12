@@ -12,11 +12,20 @@ public class ItemSO : ScriptableObject
     public Quaternion itemRotationOffset;
     public ItemType type;
     
-    [Header("Market Info")]
+    [Header("Loot values (three values per item, see design doc: Лут и экономика)")]
+    [Tooltip("Цена на чёрном рынке, тенге")]
     public int minPrice;
     public int maxPrice;
+    [Tooltip("Концентрация радиации (идёт в квоту зоны)")]
     public int minRadiation;
     public int maxRadiation;
+    [Tooltip("Содержание бензина, литры (только у топливных вещей)")]
+    public int minFuel;
+    public int maxFuel;
+
+    [Header("Carrying")]
+    [Tooltip("Тяжёлая вещь (бочка, холодильник): нести вдвоём. Механика переноса будет позже.")]
+    public bool needsTwoCarriers;
     
     
     [Header("IK position (skip if dont need)")]

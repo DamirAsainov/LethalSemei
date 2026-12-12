@@ -35,6 +35,9 @@ namespace NTC.Global.System
             if (health <= 0)
             {
                 health = 0;
+                // Умерший игрок роняет всё, что нёс
+                if (TryGetComponent(out PlayerInventory inventory))
+                    inventory.ServerDropAll();
                 RpcOnDeath();
                 dieable.Die();
             }

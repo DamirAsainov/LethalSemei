@@ -1,4 +1,5 @@
-﻿using System.Collections.Generic;
+﻿using System;
+using System.Collections.Generic;
 using Mirror;
 using UnityEngine;
 
@@ -19,7 +20,7 @@ namespace UpdatedSpawner
 
         public static ObjectPooler Instance;
 
-        public override void OnStartServer()    
+        public override void OnStartServer()
         {
             Instance = this;
             poolDictionary = new Dictionary<string, Queue<GameObject>>();
@@ -31,7 +32,7 @@ namespace UpdatedSpawner
                 for (int i = 0; i < item.size; i++)
                 {
                     GameObject obj = Instantiate(item.prefab);
-                    obj.SetActive(false);         
+                    obj.SetActive(false);
                     objectPool.Enqueue(obj);
                 }
 
@@ -39,19 +40,30 @@ namespace UpdatedSpawner
             }
         }
 
-        public GameObject SpawnFromPool(string tag, Vector3 position, Quaternion rotation)
+        /// <summary>
+        /// Достаёт объект из пула и спавнит его по сети. Объект уходит из очереди насовсем:
+        /// раньше он сразу вставал обратно, и один и тот же объект могли заспавнить дважды.
+        /// beforeSpawn вызывается до NetworkServer.Spawn: спавнер кладёт сюда данные для OnStartServer.
+        /// </summary>
+        public GameObject SpawnFromPool(string tag, Vector3 position, Quaternion rotation, Action<GameObject> beforeSpawn = null)
         {
-            if (!NetworkServer.active) return null;     
+            if (!NetworkServer.active) return null;
             if (!poolDictionary.ContainsKey(tag)) return null;
+
+            if (poolDictionary[tag].Count == 0)
+            {
+                Debug.LogWarning("Пул пуст: " + tag + ". Увеличьте size в ObjectPooler.");
+                return null;
+            }
 
             GameObject obj = poolDictionary[tag].Dequeue();
 
             obj.transform.position = position;
             obj.transform.rotation = rotation;
+            beforeSpawn?.Invoke(obj);
             obj.SetActive(true);
 
-            NetworkServer.Spawn(obj);                  
-            poolDictionary[tag].Enqueue(obj);
+            NetworkServer.Spawn(obj);
             return obj;
         }
     }

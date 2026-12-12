@@ -10,13 +10,6 @@ namespace ItemSystem
         public AudioSource audioSource; // Щелкающий звук
         [SerializeField] private AudioSource buttonAudio;
 
-        public GeigerCounterItem(ItemSO itemSO, Rigidbody rb, CharacterAnimController characterAnimController, bool isIntreactable, float detectionRadius, LayerMask itemLayer, AudioSource audioSource) : base(itemSO, rb, characterAnimController, isIntreactable)
-        {
-            this.detectionRadius = detectionRadius;
-            this.itemLayer = itemLayer;
-            this.audioSource = audioSource;
-        }
-
         private void Update()
         {
             base.Update(); // На всякий случай вызываем базовое поведение

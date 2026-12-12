@@ -19,7 +19,10 @@ MonoBehaviour:
   type: 1
   minPrice: 3000
   maxPrice: 5000
-  minRadiation: 100
-  maxRadiation: 1000
+  minRadiation: 0
+  maxRadiation: 10
+  minFuel: 15
+  maxFuel: 25
+  needsTwoCarriers: 0
   rightHandPosition: {x: 0, y: 0, z: 0}
   rightHandRotation: {x: 0, y: 0, z: 0, w: 0}

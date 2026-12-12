@@ -9,13 +9,6 @@ namespace ItemSystem
         public KeyCode toggleKey = KeyCode.F;
         [SerializeField] private AudioSource flashlightSound; 
 
-        public FlashlightItem(ItemSO itemSO, Rigidbody rb, CharacterAnimController characterAnimController, bool isIntreactable, Light flashlight, KeyCode toggleKey) : base(itemSO, rb, characterAnimController, isIntreactable)
-        {
-            this.flashlight = flashlight;
-            this.toggleKey = toggleKey;
-            
-        }
-
         public override void SetActive(bool state)
         {
             // Этот метод вызывается, когда предмет берут в ру
@@ -26,7 +19,8 @@ namespace ItemSystem
 
         public override void Update()
         {
-            if (isIntreactable) return;
+            // Клавиатуру слушает только тот, кто держит фонарик
+            if (isIntreactable || !IsHeldLocally) return;
 
             if (Input.GetKeyDown(toggleKey))
             {
