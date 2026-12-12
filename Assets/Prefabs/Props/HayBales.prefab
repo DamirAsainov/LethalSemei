@@ -1,0 +1,156 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &9116665720882539645
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 666004951584683707}
+  m_Layer: 0
+  m_Name: HayBales
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &666004951584683707
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9116665720882539645}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 8186181772120314164}
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1001 &8507741211975431903
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 666004951584683707}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: 8de34c231392511419ae01470fa2f05a, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -0.5603901
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 8de34c231392511419ae01470fa2f05a, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.025869846
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 8de34c231392511419ae01470fa2f05a, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0.013802886
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 8de34c231392511419ae01470fa2f05a, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 8de34c231392511419ae01470fa2f05a, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 8de34c231392511419ae01470fa2f05a, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 8de34c231392511419ae01470fa2f05a, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 8de34c231392511419ae01470fa2f05a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 8de34c231392511419ae01470fa2f05a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 8de34c231392511419ae01470fa2f05a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 8de34c231392511419ae01470fa2f05a, type: 3}
+      propertyPath: m_Name
+      value: HayBales
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: -8391222552659086748, guid: 8de34c231392511419ae01470fa2f05a, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1023041542479292903}
+    - targetCorrespondingSourceObject: {fileID: -5568371526223589888, guid: 8de34c231392511419ae01470fa2f05a, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 6813048309982799346}
+  m_SourcePrefab: {fileID: 100100000, guid: 8de34c231392511419ae01470fa2f05a, type: 3}
+--- !u!1 &4947408799128631519 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: -5568371526223589888, guid: 8de34c231392511419ae01470fa2f05a, type: 3}
+  m_PrefabInstance: {fileID: 8507741211975431903}
+  m_PrefabAsset: {fileID: 0}
+--- !u!64 &6813048309982799346
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4947408799128631519}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 2534964839176971238, guid: 8de34c231392511419ae01470fa2f05a, type: 3}
+--- !u!4 &8186181772120314164 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 8de34c231392511419ae01470fa2f05a, type: 3}
+  m_PrefabInstance: {fileID: 8507741211975431903}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &9051656918254027963 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: -8391222552659086748, guid: 8de34c231392511419ae01470fa2f05a, type: 3}
+  m_PrefabInstance: {fileID: 8507741211975431903}
+  m_PrefabAsset: {fileID: 0}
+--- !u!64 &1023041542479292903
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9051656918254027963}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: -5495902117074765545, guid: 8de34c231392511419ae01470fa2f05a, type: 3}

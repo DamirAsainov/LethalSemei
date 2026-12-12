@@ -79,3 +79,6 @@ crashlytics-build.properties
 
 # EasyRoads3D terrain backups
 /EasyRoads3Dv3/
+
+# Резервные копии пересобранных сцен
+/Backups/

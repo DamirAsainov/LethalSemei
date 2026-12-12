@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e4b15ae0bc089ae4594afec101e68731, type: 3}
+  m_Name: Samovar
+  m_EditorClassIdentifier: Assembly-CSharp::ItemSO
+  itemSprite: {fileID: 21300000, guid: 67fc6cfc6e9b2a94fa3c8cccace36cc8, type: 3}
+  itemName: Samovar
+  itemPositionOffset: {x: 0.0008, y: 0.00035, z: 0.00113}
+  itemRotationOffset: {x: -0.6433408, y: 0.6430263, z: -0.29372203, w: -0.2938658}
+  type: 1
+  minPrice: 2000
+  maxPrice: 6000
+  minRadiation: 30
+  maxRadiation: 120
+  minFuel: 0
+  maxFuel: 0
+  needsTwoCarriers: 0
+  rightHandPosition: {x: 0, y: 0, z: 0}
+  rightHandRotation: {x: -0.21139568, y: 0.41428143, z: 0.65621215, w: 0.5941956}

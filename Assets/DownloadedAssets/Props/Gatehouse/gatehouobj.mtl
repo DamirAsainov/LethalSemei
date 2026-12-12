@@ -1,0 +1,10 @@
+newmtl Exterior
+Kd 1 1 1
+newmtl Exterior.001
+Kd 1 1 1
+newmtl glass
+Kd 1 1 1
+newmtl glass.001
+Kd 1 1 1
+newmtl interior
+Kd 1 1 1
