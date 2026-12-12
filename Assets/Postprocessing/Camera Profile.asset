@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ccf1aba9553839d41ae37dd52e9ebcce, type: 3}
   m_Name: MotionBlur
   m_EditorClassIdentifier: 
-  active: 1
+  active: 0
   mode:
     m_OverrideState: 1
     m_Value: 0
@@ -103,7 +103,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c01700fd266d6914ababb731e09af2eb, type: 3}
   m_Name: DepthOfField
   m_EditorClassIdentifier: 
-  active: 1
+  active: 0
   mode:
     m_OverrideState: 1
     m_Value: 1
@@ -295,7 +295,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 899c54efeace73346a0a16faa3afe726, type: 3}
   m_Name: Vignette
   m_EditorClassIdentifier: 
-  active: 1
+  active: 0
   color:
     m_OverrideState: 1
     m_Value: {r: 0, g: 0, b: 0, a: 1}
@@ -592,10 +592,10 @@ MonoBehaviour:
     m_Value: 8
   intensity:
     m_OverrideState: 1
-    m_Value: 0.34
+    m_Value: 0.76
   response:
     m_OverrideState: 1
-    m_Value: 0.932
+    m_Value: 0.613
   texture:
     m_OverrideState: 1
     m_Value: {fileID: 0}
@@ -617,7 +617,7 @@ MonoBehaviour:
     m_Value: {x: 1, y: 0.92571235, z: 0.8476909, w: -0.06385175}
   gamma:
     m_OverrideState: 0
-    m_Value: {x: 0.6440696, y: 0.27462333, z: 1, w: 0}
+    m_Value: {x: 0.6440697, y: 0.27462333, z: 1, w: 0}
   gain:
     m_OverrideState: 0
     m_Value: {x: 1, y: 0.7651955, z: 0.5759255, w: 0}

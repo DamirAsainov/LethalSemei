@@ -26,5 +26,20 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/Online/Pavlodar Online.unity
     guid: 63d11cfcc12844c4081318d2910689c3
+  - enabled: 1
+    path: Assets/_Project/Scenes/Mine.unity
+    guid: 953615600c6a8e84a8204a7080f7a1e7
+  - enabled: 1
+    path: Assets/_Project/Scenes/Semey900.unity
+    guid: bb55ec092bb78784aadbf931039cb6fc
+  - enabled: 1
+    path: Assets/_Project/Scenes/Semey900 1.unity
+    guid: 54d8cc93566bf43448f30fefc0147792
+  - enabled: 1
+    path: "Assets/_Project/Scenes/Semey900 (\u043D\u043E\u0432\u0430\u044F).unity"
+    guid: a817b61984920ff4bb442c3191cdb29d
+  - enabled: 1
+    path: "Assets/_Project/Scenes/Mine (\u043D\u043E\u0432\u0430\u044F).unity"
+    guid: 75221079ce9af284689b9148c1dd092a
   m_configObjects:
     com.unity.input.settings: {fileID: 11400000, guid: 9eb07e2d669e9c94e9d7d3c782a916f7, type: 2}

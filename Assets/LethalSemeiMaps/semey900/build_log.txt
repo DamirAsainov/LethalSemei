@@ -1,0 +1,170 @@
+[LethalSemei] Вариант semey900 собран: Assets/_Project/Terrains/semey900_TerrainData 10.asset
+Exception: NullReferenceException: Object reference not set to an instance of an object
+UnityEditor.EditorStyles.get_label () (at <f55519412ee942b8895d185c6d279cf0>:0)
+Mirror.NetworkInformationPreview+Styles..ctor () (at Assets/Mirror/Editor/NetworkInformationPreview.cs:25)
+Mirror.NetworkInformationPreview..ctor () (at Assets/Mirror/Editor/NetworkInformationPreview.cs:63)
+System.Reflection.RuntimeConstructorInfo.InternalInvoke (System.Object obj, System.Object[] parameters, System.Boolean wrapExceptions) (at <30d401bd7c3c4c30a2f2eb323f010622>:0)
+Rethrow as TargetInvocationException: Exception has been thrown by the target of an invocation.
+System.Reflection.RuntimeConstructorInfo.InternalInvoke (System.Object obj, System.Object[] parameters, System.Boolean wrapExceptions) (at <30d401bd7c3c4c30a2f2eb323f010622>:0)
+System.RuntimeType.CreateInstanceMono (System.Boolean nonPublic, System.Boolean wrapExceptions) (at <30d401bd7c3c4c30a2f2eb323f010622>:0)
+System.RuntimeType.CreateInstanceSlow (System.Boolean publicOnly, System.Boolean wrapExceptions, System.Boolean skipCheckThis, System.Boolean fillCache) (at <30d401bd7c3c4c30a2f2eb323f010622>:0)
+System.RuntimeType.CreateInstanceDefaultCtor (System.Boolean publicOnly, System.Boolean skipCheckThis, System.Boolean fillCache, System.Boolean wrapExceptions, System.Threading.StackCrawlMark& stackMark) (at <30d401bd7c3c4c30a2f2eb323f010622>:0)
+System.Activator.CreateInstance (System.Type type, System.Boolean nonPublic, System.Boolean wrapExceptions) (at <30d401bd7c3c4c30a2f2eb323f010622>:0)
+System.Activator.CreateInstance (System.Type type, System.Boolean nonPublic) (at <30d401bd7c3c4c30a2f2eb323f010622>:0)
+System.Activator.CreateInstance (System.Type type) (at <30d401bd7c3c4c30a2f2eb323f010622>:0)
+UnityEditor.PropertyEditor.GetPreviewsForType (UnityEditor.Editor editor) (at <f55519412ee942b8895d185c6d279cf0>:0)
+UnityEditor.PropertyEditor.CreatePreviewables () (at <f55519412ee942b8895d185c6d279cf0>:0)
+UnityEditor.PropertyEditor.RebuildContentsContainers () (at <f55519412ee942b8895d185c6d279cf0>:0)
+UnityEditor.InspectorWindow.RedrawFromNative () (at <f55519412ee942b8895d185c6d279cf0>:0)
+UnityEditor.AssetDatabase:SaveAssets()
+LethalSemeiNotesBuilder:BuildDatabase(String) (at Assets/LethalSemeiNotes/Editor/LethalSemeiNotesBuilder.cs:122)
+LethalSemeiNotesBuilder:Populate(GameObject, String, List`1) (at Assets/LethalSemeiNotes/Editor/LethalSemeiNotesBuilder.cs:132)
+LethalSemeiTerrainBuilder:CreateScene(String, Boolean) (at Assets/LethalSemeiMaps/Editor/LethalSemeiSceneBuilder.cs:107)
+LethalSemeiTerrainBuilder:AutoBuild(String) (at Assets/LethalSemeiMaps/Editor/LethalSemeiSceneBuilder.cs:142)
+LethalSemeiAutoBuild:Check() (at Assets/LethalSemeiMaps/Editor/LethalSemeiAutoBuild.cs:35)
+UnityEditor.EditorApplication:Internal_CallDelayFunctions()
+
+Exception: NullReferenceException: Object reference not set to an instance of an object
+UnityEditor.EditorStyles.get_label () (at <f55519412ee942b8895d185c6d279cf0>:0)
+Mirror.NetworkInformationPreview+Styles..ctor () (at Assets/Mirror/Editor/NetworkInformationPreview.cs:25)
+Mirror.NetworkInformationPreview..ctor () (at Assets/Mirror/Editor/NetworkInformationPreview.cs:63)
+System.Reflection.RuntimeConstructorInfo.InternalInvoke (System.Object obj, System.Object[] parameters, System.Boolean wrapExceptions) (at <30d401bd7c3c4c30a2f2eb323f010622>:0)
+Rethrow as TargetInvocationException: Exception has been thrown by the target of an invocation.
+System.Reflection.RuntimeConstructorInfo.InternalInvoke (System.Object obj, System.Object[] parameters, System.Boolean wrapExceptions) (at <30d401bd7c3c4c30a2f2eb323f010622>:0)
+System.RuntimeType.CreateInstanceMono (System.Boolean nonPublic, System.Boolean wrapExceptions) (at <30d401bd7c3c4c30a2f2eb323f010622>:0)
+System.RuntimeType.CreateInstanceSlow (System.Boolean publicOnly, System.Boolean wrapExceptions, System.Boolean skipCheckThis, System.Boolean fillCache) (at <30d401bd7c3c4c30a2f2eb323f010622>:0)
+System.RuntimeType.CreateInstanceDefaultCtor (System.Boolean publicOnly, System.Boolean skipCheckThis, System.Boolean fillCache, System.Boolean wrapExceptions, System.Threading.StackCrawlMark& stackMark) (at <30d401bd7c3c4c30a2f2eb323f010622>:0)
+System.Activator.CreateInstance (System.Type type, System.Boolean nonPublic, System.Boolean wrapExceptions) (at <30d401bd7c3c4c30a2f2eb323f010622>:0)
+System.Activator.CreateInstance (System.Type type, System.Boolean nonPublic) (at <30d401bd7c3c4c30a2f2eb323f010622>:0)
+System.Activator.CreateInstance (System.Type type) (at <30d401bd7c3c4c30a2f2eb323f010622>:0)
+UnityEditor.PropertyEditor.GetPreviewsForType (UnityEditor.Editor editor) (at <f55519412ee942b8895d185c6d279cf0>:0)
+UnityEditor.PropertyEditor.CreatePreviewables () (at <f55519412ee942b8895d185c6d279cf0>:0)
+UnityEditor.PropertyEditor.RebuildContentsContainers () (at <f55519412ee942b8895d185c6d279cf0>:0)
+UnityEditor.InspectorWindow.OnSelectionChanged () (at <f55519412ee942b8895d185c6d279cf0>:0)
+UnityEditor.Selection.Internal_CallSelectionChanged () (at <f55519412ee942b8895d185c6d279cf0>:0)
+UnityEditor.AssetDatabase:SaveAssets()
+LethalSemeiNotesBuilder:BuildDatabase(String) (at Assets/LethalSemeiNotes/Editor/LethalSemeiNotesBuilder.cs:122)
+LethalSemeiNotesBuilder:Populate(GameObject, String, List`1) (at Assets/LethalSemeiNotes/Editor/LethalSemeiNotesBuilder.cs:132)
+LethalSemeiTerrainBuilder:CreateScene(String, Boolean) (at Assets/LethalSemeiMaps/Editor/LethalSemeiSceneBuilder.cs:107)
+LethalSemeiTerrainBuilder:AutoBuild(String) (at Assets/LethalSemeiMaps/Editor/LethalSemeiSceneBuilder.cs:142)
+LethalSemeiAutoBuild:Check() (at Assets/LethalSemeiMaps/Editor/LethalSemeiAutoBuild.cs:35)
+UnityEditor.EditorApplication:Internal_CallDelayFunctions()
+
+[LethalSemei] база записок semey900: 8 шт., финал после 6
+[LethalSemei] записки расставлены: 8 из 8 (маркеров было 8)
+[LethalSemei] проверка посадки: объектов 2224, висели 8, утонули 43, физика заморожена у 0
+[LethalSemei]   висел 0,45 м: Заборы (заглушки)/Забор
+[LethalSemei]   висел 0,54 м: Заборы (заглушки)/Забор
+[LethalSemei]   висел 1,69 м: Заборы (заглушки)/Забор
+[LethalSemei]   висел 1,17 м: Заборы (заглушки)/Забор
+[LethalSemei]   висел 1,91 м: Заборы (заглушки)/Забор
+[LethalSemei]   висел 3,16 м: Заборы (заглушки)/Забор
+[LethalSemei]   висел 0,70 м: Заборы (заглушки)/Забор
+[LethalSemei]   висел 1,65 м: Заборы (заглушки)/Забор
+[LethalSemei]   утонул 0,98 м: Декор (камни, ящики, бочки)/Скамейка
+[LethalSemei]   утонул 0,99 м: Декор (камни, ящики, бочки)/Скамейка
+[LethalSemei]   утонул 0,97 м: Декор (камни, ящики, бочки)/Скамейка
+[LethalSemei]   утонул 2,57 м: Декор (камни, ящики, бочки)/Скамейка
+[LethalSemei]   утонул 0,12 м: Декор (камни, ящики, бочки)/Хлам во дворе
+[LethalSemei]   утонул 0,05 м: Декор (камни, ящики, бочки)/Хлам во дворе
+[LethalSemei]   утонул 0,13 м: Декор (камни, ящики, бочки)/Хлам во дворе
+[LethalSemei]   утонул 5,83 м: Декор (камни, ящики, бочки)/Лодка на берегу
+[LethalSemei]   утонул 8,66 м: Декор (камни, ящики, бочки)/Лодка на берегу
+[LethalSemei]   утонул 7,20 м: Декор (камни, ящики, бочки)/Лодка на берегу
+[LethalSemei]   утонул 3,36 м: Декор (камни, ящики, бочки)/Лодка на берегу
+[LethalSemei]   утонул 2,63 м: Декор (камни, ящики, бочки)/Лодка на берегу
+[LethalSemei]   утонул 0,38 м: Декор (камни, ящики, бочки)/Камни на том берегу
+[LethalSemei]   утонул 0,28 м: Декор (камни, ящики, бочки)/Камни на том берегу
+[LethalSemei]   утонул 0,36 м: Декор (камни, ящики, бочки)/Камни на том берегу
+[LethalSemei]   утонул 0,41 м: Декор (камни, ящики, бочки)/Камни на том берегу
+[LethalSemei]   утонул 0,80 м: Декор (камни, ящики, бочки)/Хлам
+[LethalSemei]   утонул 0,18 м: Декор (камни, ящики, бочки)/Хлам
+[LethalSemei]   утонул 0,06 м: Декор (камни, ящики, бочки)/Хлам
+[LethalSemei]   утонул 0,15 м: Декор (камни, ящики, бочки)/Хлам
+[LethalSemei]   утонул 0,11 м: Декор (камни, ящики, бочки)/Хлам
+[LethalSemei]   утонул 0,10 м: Декор (камни, ящики, бочки)/Хлам
+[LethalSemei]   утонул 7,20 м: Декор (камни, ящики, бочки)/Кустарник
+[LethalSemei]   утонул 12,94 м: Декор (камни, ящики, бочки)/Кустарник
+[LethalSemei]   утонул 0,13 м: Декор (камни, ящики, бочки)/Мусор
+[LethalSemei]   утонул 0,57 м: Декор (камни, ящики, бочки)/Мусор
+[LethalSemei]   утонул 0,17 м: Декор (камни, ящики, бочки)/Мусор
+[LethalSemei]   утонул 0,14 м: Декор (камни, ящики, бочки)/Мусор
+[LethalSemei]   утонул 0,36 м: Декор (камни, ящики, бочки)/Мусор
+[LethalSemei]   утонул 0,16 м: Декор (камни, ящики, бочки)/Мусор
+[LethalSemei]   утонул 0,08 м: Декор (камни, ящики, бочки)/Мусор
+[LethalSemei]   утонул 0,20 м: Декор (камни, ящики, бочки)/Мусор
+Warning: [LethalSemei] зомби не настроены: NPCSpawner=False, NetworkIdentity=True
+Exception: NullReferenceException: Object reference not set to an instance of an object
+UnityEditor.EditorStyles.get_label () (at <f55519412ee942b8895d185c6d279cf0>:0)
+Mirror.NetworkInformationPreview+Styles..ctor () (at Assets/Mirror/Editor/NetworkInformationPreview.cs:25)
+Mirror.NetworkInformationPreview..ctor () (at Assets/Mirror/Editor/NetworkInformationPreview.cs:63)
+System.Reflection.RuntimeConstructorInfo.InternalInvoke (System.Object obj, System.Object[] parameters, System.Boolean wrapExceptions) (at <30d401bd7c3c4c30a2f2eb323f010622>:0)
+Rethrow as TargetInvocationException: Exception has been thrown by the target of an invocation.
+System.Reflection.RuntimeConstructorInfo.InternalInvoke (System.Object obj, System.Object[] parameters, System.Boolean wrapExceptions) (at <30d401bd7c3c4c30a2f2eb323f010622>:0)
+System.RuntimeType.CreateInstanceMono (System.Boolean nonPublic, System.Boolean wrapExceptions) (at <30d401bd7c3c4c30a2f2eb323f010622>:0)
+System.RuntimeType.CreateInstanceSlow (System.Boolean publicOnly, System.Boolean wrapExceptions, System.Boolean skipCheckThis, System.Boolean fillCache) (at <30d401bd7c3c4c30a2f2eb323f010622>:0)
+System.RuntimeType.CreateInstanceDefaultCtor (System.Boolean publicOnly, System.Boolean skipCheckThis, System.Boolean fillCache, System.Boolean wrapExceptions, System.Threading.StackCrawlMark& stackMark) (at <30d401bd7c3c4c30a2f2eb323f010622>:0)
+System.Activator.CreateInstance (System.Type type, System.Boolean nonPublic, System.Boolean wrapExceptions) (at <30d401bd7c3c4c30a2f2eb323f010622>:0)
+System.Activator.CreateInstance (System.Type type, System.Boolean nonPublic) (at <30d401bd7c3c4c30a2f2eb323f010622>:0)
+System.Activator.CreateInstance (System.Type type) (at <30d401bd7c3c4c30a2f2eb323f010622>:0)
+UnityEditor.PropertyEditor.GetPreviewsForType (UnityEditor.Editor editor) (at <f55519412ee942b8895d185c6d279cf0>:0)
+UnityEditor.PropertyEditor.CreatePreviewables () (at <f55519412ee942b8895d185c6d279cf0>:0)
+UnityEditor.PropertyEditor.RebuildContentsContainers () (at <f55519412ee942b8895d185c6d279cf0>:0)
+UnityEditor.InspectorWindow.RedrawFromNative () (at <f55519412ee942b8895d185c6d279cf0>:0)
+UnityEditor.AssetDatabase:CreateAsset(Object, String)
+LethalSemeiTerrainBuilder:BakeNavMesh(GameObject, String) (at Assets/LethalSemeiMaps/Editor/LethalSemeiSceneBuilder.cs:476)
+LethalSemeiTerrainBuilder:CreateScene(String, Boolean) (at Assets/LethalSemeiMaps/Editor/LethalSemeiSceneBuilder.cs:112)
+LethalSemeiTerrainBuilder:AutoBuild(String) (at Assets/LethalSemeiMaps/Editor/LethalSemeiSceneBuilder.cs:142)
+LethalSemeiAutoBuild:Check() (at Assets/LethalSemeiMaps/Editor/LethalSemeiAutoBuild.cs:35)
+UnityEditor.EditorApplication:Internal_CallDelayFunctions()
+
+[LethalSemei] Сцена готова: Assets/_Project/Scenes/Semey900.unity. Укажите её как Online Scene у NetworkManager и добавьте Zombie3 и предметы в Registered Spawnable Prefabs.
+build seconds: 14,4
+markers struct: 242
+markers start: 1
+markers bunker: 2
+markers loot1: 7
+markers loot: 21
+markers loot2: 10
+markers loot3: 4
+markers zombie1: 5
+markers zombie: 15
+markers zombie2: 5
+markers zombie3: 5
+markers vantage: 2
+markers note: 8
+markers patrol: 10
+markers decor: 1904
+floating: Variant_semey900/Декор (камни, ящики, бочки)/Бурьян gap=10,8 size=(1.54, 4.00, 1.27)
+floating: Variant_semey900/Декор (камни, ящики, бочки)/Кустарник/URP_Tree_1_LOD_3(Clone) gap=1,8 size=(12.10, 9.73, 12.55)
+floating: Variant_semey900/Декор (камни, ящики, бочки)/Кустарник/URP_Tree_3_LOD_0(Clone) gap=13,5 size=(11.89, 11.94, 10.99)
+floating: Variant_semey900/Декор (камни, ящики, бочки)/Кустарник/URP_Tree_3_LOD_3(Clone) gap=10,6 size=(8.95, 7.45, 8.59)
+floating: Variant_semey900/Декор (камни, ящики, бочки)/Кустарник/URP_Tree_3_LOD_1(Clone) gap=9,8 size=(14.89, 12.25, 15.12)
+floating: Variant_semey900/Декор (камни, ящики, бочки)/Кустарник/URP_Tree_1_LOD_3(Clone) gap=9,6 size=(12.92, 11.23, 12.25)
+floating: Variant_semey900/Декор (камни, ящики, бочки)/Бурьян gap=11,6 size=(1.47, 3.43, 1.14)
+floating: Variant_semey900/Постройки (заглушки)/Ограждение моста gap=12,3 size=(6.09, 2.20, 7.55)
+floating: Variant_semey900/Постройки (заглушки)/Ограждение моста gap=16,0 size=(6.09, 2.20, 7.55)
+floating: Variant_semey900/Декор (камни, ящики, бочки)/Кустарник/URP_Tree_3_LOD_3(Clone) gap=10,9 size=(15.41, 12.32, 15.13)
+floating: Variant_semey900/Декор (камни, ящики, бочки)/Бурьян gap=8,8 size=(2.47, 5.31, 2.45)
+floating: Variant_semey900/Декор (камни, ящики, бочки)/Кустарник/URP_Tree_1_LOD_2(Clone) gap=10,1 size=(10.18, 7.26, 9.70)
+floating: Variant_semey900/Декор (камни, ящики, бочки)/Кустарник/URP_Tree_1_LOD_1(Clone) gap=3,0 size=(19.23, 12.42, 19.48)
+floating: Variant_semey900/Постройки (заглушки)/Ограждение моста gap=21,1 size=(6.09, 2.20, 7.55)
+floating: Variant_semey900/Декор (камни, ящики, бочки)/Бурьян gap=11,3 size=(2.07, 5.44, 2.04)
+floating: Variant_semey900/Декор (камни, ящики, бочки)/Кустарник/URP_Tree_1_LOD_1(Clone) gap=1,7 size=(12.38, 9.36, 13.20)
+floating: Variant_semey900/Декор (камни, ящики, бочки)/Бурьян gap=12,4 size=(1.34, 3.57, 1.52)
+floating: Variant_semey900/Декор (камни, ящики, бочки)/Фонарь на мосту gap=8,1 size=(1.89, 7.50, 2.02)
+floating: Variant_semey900/Декор (камни, ящики, бочки)/Кустарник/URP_Tree_1_LOD_0(Clone) gap=12,7 size=(13.01, 9.10, 12.24)
+floating: Variant_semey900/Декор (камни, ящики, бочки)/Кустарник/URP_Tree_1_LOD_1(Clone) gap=2,4 size=(14.09, 8.98, 13.93)
+floating: Variant_semey900/Декор (камни, ящики, бочки)/Кустарник/URP_Tree_2_LOD_1(Clone) gap=8,3 size=(13.57, 12.15, 13.98)
+floating: Variant_semey900/Декор (камни, ящики, бочки)/Кустарник/URP_Tree_2_LOD_2(Clone) gap=13,0 size=(7.10, 6.96, 6.70)
+floating: Variant_semey900/Декор (камни, ящики, бочки)/Бурьян gap=10,8 size=(1.41, 2.33, 2.11)
+floating: Variant_semey900/Декор (камни, ящики, бочки)/Кустарник/URP_Tree_3_LOD_2(Clone) gap=12,4 size=(9.85, 8.58, 10.27)
+floating: Variant_semey900/Декор (камни, ящики, бочки)/Кустарник/URP_Tree_3_LOD_1(Clone) gap=10,6 size=(8.83, 7.46, 8.55)
+floating total: 382
+preview ok: preview_1_overview
+preview ok: preview_2_bridge
+preview ok: preview_3_center
+preview ok: preview_4_north
+preview ok: preview_5_private
+preview ok: preview_6_ground_yard
+preview ok: preview_7_ground_private
