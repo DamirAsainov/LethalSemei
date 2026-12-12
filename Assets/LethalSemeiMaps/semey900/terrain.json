@@ -1,0 +1,81 @@
+{
+ "name": "semey900",
+ "night": true,
+ "size": 900.0,
+ "height": 160.0,
+ "resolution": 1025,
+ "waterLevel": 27.0,
+ "layers": [
+  "Assets/DownloadedAssets/MicroVerse-Extras/Terrain Textures/Layers/Grass 06.terrainlayer",
+  "Assets/DownloadedAssets/WorldMaterialsFree/Resource Files/CoarseConcrete/CoarseConcrete_Albedo.png|Assets/DownloadedAssets/WorldMaterialsFree/Resource Files/CoarseConcrete/CoarseConcrete_normal.png|6",
+  "Assets/DownloadedAssets/WorldMaterialsFree/Resource Files/PebbledGravel/PebbledGravel_Albedo.png|Assets/DownloadedAssets/WorldMaterialsFree/Resource Files/PebbledGravel/PebbledGravel_normal.png|4",
+  "Assets/DownloadedAssets/WorldMaterialsFree/Resource Files/WavySand/WavySand_albedo.png|Assets/DownloadedAssets/WorldMaterialsFree/Resource Files/WavySand/WavySand_normal.png|8"
+ ],
+ "treePrefabs": [
+  "Assets/DownloadedAssets/Tree_Packs/URP_Tree_Pack/Prefabs/URP_Tree_1.prefab",
+  "Assets/DownloadedAssets/Tree_Packs/URP_Tree_Pack/Prefabs/URP_Tree_2.prefab",
+  "Assets/DownloadedAssets/Tree_Packs/URP_Tree_Pack/Prefabs/URP_Tree_3.prefab"
+ ],
+ "details": [
+  {
+   "prefab": "Assets/Flooded_Grounds/Prefabs/Nature/Grass/Grass_Small_A.prefab",
+   "mask": "detail_0.png",
+   "minW": 0.7,
+   "maxW": 1.1,
+   "minH": 0.7,
+   "maxH": 1.1,
+   "dry": "#8C7A48",
+   "healthy": "#5E6B3A"
+  },
+  {
+   "prefab": "Assets/Flooded_Grounds/Prefabs/Nature/Grass/Grass_Small_C.prefab",
+   "mask": "detail_1.png",
+   "minW": 0.7,
+   "maxW": 1.2,
+   "minH": 0.7,
+   "maxH": 1.2,
+   "dry": "#8C7A48",
+   "healthy": "#5E6B3A"
+  },
+  {
+   "prefab": "Assets/Flooded_Grounds/Prefabs/Nature/Grass/Grass_Med_A.prefab",
+   "mask": "detail_2.png",
+   "minW": 0.8,
+   "maxW": 1.2,
+   "minH": 0.8,
+   "maxH": 1.2,
+   "dry": "#8C7A48",
+   "healthy": "#5E6B3A"
+  },
+  {
+   "prefab": "Assets/Flooded_Grounds/Prefabs/Nature/Grass/Grass_Med_C.prefab",
+   "mask": "detail_3.png",
+   "minW": 0.8,
+   "maxW": 1.3,
+   "minH": 0.8,
+   "maxH": 1.3,
+   "dry": "#8C7A48",
+   "healthy": "#5E6B3A"
+  },
+  {
+   "prefab": "Assets/Flooded_Grounds/Prefabs/Nature/Grass/Grass_Tall_A.prefab",
+   "mask": "detail_4.png",
+   "minW": 0.8,
+   "maxW": 1.3,
+   "minH": 0.8,
+   "maxH": 1.3,
+   "dry": "#8C7A48",
+   "healthy": "#5E6B3A"
+  },
+  {
+   "prefab": "Assets/Flooded_Grounds/Prefabs/Nature/Grass/Grass_Tall_B.prefab",
+   "mask": "detail_5.png",
+   "minW": 0.9,
+   "maxW": 1.4,
+   "minH": 0.9,
+   "maxH": 1.4,
+   "dry": "#8C7A48",
+   "healthy": "#5E6B3A"
+  }
+ ]
+}

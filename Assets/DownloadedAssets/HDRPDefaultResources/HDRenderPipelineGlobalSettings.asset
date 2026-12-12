@@ -197,6 +197,7 @@ MonoBehaviour:
       - rid: 8667964855370907875
       - rid: 8667964855370907876
       - rid: 8667964855370907877
+      - rid: 6197513968904306688
     m_RuntimeSettings:
       m_List: []
   renderingLayerNames:
@@ -242,6 +243,10 @@ MonoBehaviour:
   references:
     version: 2
     RefIds:
+    - rid: 6197513968904306688
+      type: {class: AlphaUpscaler/RuntimeResources, ns: UnityEngine.Rendering, asm: Unity.RenderPipelines.Core.Runtime}
+      data:
+        m_AlphaUpscaleCS: {fileID: 7200000, guid: f10c23179af641eea368ee165b2e97cf, type: 3}
     - rid: 8667964855370907839
       type: {class: HDRenderingLayersLimitSettings, ns: UnityEditor.Rendering.HighDefinition, asm: Unity.RenderPipelines.HighDefinition.Editor}
       data:
