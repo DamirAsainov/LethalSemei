@@ -1,0 +1,137 @@
+[LethalSemei] Вариант mine собран: Assets/_Project/Terrains/mine_TerrainData 10.asset
+Exception: NullReferenceException: Object reference not set to an instance of an object
+UnityEditor.EditorStyles.get_label () (at <f55519412ee942b8895d185c6d279cf0>:0)
+Mirror.NetworkInformationPreview+Styles..ctor () (at Assets/Mirror/Editor/NetworkInformationPreview.cs:25)
+Mirror.NetworkInformationPreview..ctor () (at Assets/Mirror/Editor/NetworkInformationPreview.cs:63)
+System.Reflection.RuntimeConstructorInfo.InternalInvoke (System.Object obj, System.Object[] parameters, System.Boolean wrapExceptions) (at <30d401bd7c3c4c30a2f2eb323f010622>:0)
+Rethrow as TargetInvocationException: Exception has been thrown by the target of an invocation.
+System.Reflection.RuntimeConstructorInfo.InternalInvoke (System.Object obj, System.Object[] parameters, System.Boolean wrapExceptions) (at <30d401bd7c3c4c30a2f2eb323f010622>:0)
+System.RuntimeType.CreateInstanceMono (System.Boolean nonPublic, System.Boolean wrapExceptions) (at <30d401bd7c3c4c30a2f2eb323f010622>:0)
+System.RuntimeType.CreateInstanceSlow (System.Boolean publicOnly, System.Boolean wrapExceptions, System.Boolean skipCheckThis, System.Boolean fillCache) (at <30d401bd7c3c4c30a2f2eb323f010622>:0)
+System.RuntimeType.CreateInstanceDefaultCtor (System.Boolean publicOnly, System.Boolean skipCheckThis, System.Boolean fillCache, System.Boolean wrapExceptions, System.Threading.StackCrawlMark& stackMark) (at <30d401bd7c3c4c30a2f2eb323f010622>:0)
+System.Activator.CreateInstance (System.Type type, System.Boolean nonPublic, System.Boolean wrapExceptions) (at <30d401bd7c3c4c30a2f2eb323f010622>:0)
+System.Activator.CreateInstance (System.Type type, System.Boolean nonPublic) (at <30d401bd7c3c4c30a2f2eb323f010622>:0)
+System.Activator.CreateInstance (System.Type type) (at <30d401bd7c3c4c30a2f2eb323f010622>:0)
+UnityEditor.PropertyEditor.GetPreviewsForType (UnityEditor.Editor editor) (at <f55519412ee942b8895d185c6d279cf0>:0)
+UnityEditor.PropertyEditor.CreatePreviewables () (at <f55519412ee942b8895d185c6d279cf0>:0)
+UnityEditor.PropertyEditor.RebuildContentsContainers () (at <f55519412ee942b8895d185c6d279cf0>:0)
+UnityEditor.InspectorWindow.RedrawFromNative () (at <f55519412ee942b8895d185c6d279cf0>:0)
+UnityEditor.AssetDatabase:SaveAssets()
+LethalSemeiNotesBuilder:BuildDatabase(String) (at Assets/LethalSemeiNotes/Editor/LethalSemeiNotesBuilder.cs:122)
+LethalSemeiNotesBuilder:Populate(GameObject, String, List`1) (at Assets/LethalSemeiNotes/Editor/LethalSemeiNotesBuilder.cs:132)
+LethalSemeiTerrainBuilder:CreateScene(String, Boolean) (at Assets/LethalSemeiMaps/Editor/LethalSemeiSceneBuilder.cs:108)
+LethalSemeiTerrainBuilder:AutoBuild(String) (at Assets/LethalSemeiMaps/Editor/LethalSemeiSceneBuilder.cs:144)
+LethalSemeiAutoBuild:Check() (at Assets/LethalSemeiMaps/Editor/LethalSemeiAutoBuild.cs:35)
+UnityEditor.EditorApplication:Internal_CallDelayFunctions()
+
+Exception: NullReferenceException: Object reference not set to an instance of an object
+UnityEditor.EditorStyles.get_label () (at <f55519412ee942b8895d185c6d279cf0>:0)
+Mirror.NetworkInformationPreview+Styles..ctor () (at Assets/Mirror/Editor/NetworkInformationPreview.cs:25)
+Mirror.NetworkInformationPreview..ctor () (at Assets/Mirror/Editor/NetworkInformationPreview.cs:63)
+System.Reflection.RuntimeConstructorInfo.InternalInvoke (System.Object obj, System.Object[] parameters, System.Boolean wrapExceptions) (at <30d401bd7c3c4c30a2f2eb323f010622>:0)
+Rethrow as TargetInvocationException: Exception has been thrown by the target of an invocation.
+System.Reflection.RuntimeConstructorInfo.InternalInvoke (System.Object obj, System.Object[] parameters, System.Boolean wrapExceptions) (at <30d401bd7c3c4c30a2f2eb323f010622>:0)
+System.RuntimeType.CreateInstanceMono (System.Boolean nonPublic, System.Boolean wrapExceptions) (at <30d401bd7c3c4c30a2f2eb323f010622>:0)
+System.RuntimeType.CreateInstanceSlow (System.Boolean publicOnly, System.Boolean wrapExceptions, System.Boolean skipCheckThis, System.Boolean fillCache) (at <30d401bd7c3c4c30a2f2eb323f010622>:0)
+System.RuntimeType.CreateInstanceDefaultCtor (System.Boolean publicOnly, System.Boolean skipCheckThis, System.Boolean fillCache, System.Boolean wrapExceptions, System.Threading.StackCrawlMark& stackMark) (at <30d401bd7c3c4c30a2f2eb323f010622>:0)
+System.Activator.CreateInstance (System.Type type, System.Boolean nonPublic, System.Boolean wrapExceptions) (at <30d401bd7c3c4c30a2f2eb323f010622>:0)
+System.Activator.CreateInstance (System.Type type, System.Boolean nonPublic) (at <30d401bd7c3c4c30a2f2eb323f010622>:0)
+System.Activator.CreateInstance (System.Type type) (at <30d401bd7c3c4c30a2f2eb323f010622>:0)
+UnityEditor.PropertyEditor.GetPreviewsForType (UnityEditor.Editor editor) (at <f55519412ee942b8895d185c6d279cf0>:0)
+UnityEditor.PropertyEditor.CreatePreviewables () (at <f55519412ee942b8895d185c6d279cf0>:0)
+UnityEditor.PropertyEditor.RebuildContentsContainers () (at <f55519412ee942b8895d185c6d279cf0>:0)
+UnityEditor.InspectorWindow.OnSelectionChanged () (at <f55519412ee942b8895d185c6d279cf0>:0)
+UnityEditor.Selection.Internal_CallSelectionChanged () (at <f55519412ee942b8895d185c6d279cf0>:0)
+UnityEditor.AssetDatabase:SaveAssets()
+LethalSemeiNotesBuilder:BuildDatabase(String) (at Assets/LethalSemeiNotes/Editor/LethalSemeiNotesBuilder.cs:122)
+LethalSemeiNotesBuilder:Populate(GameObject, String, List`1) (at Assets/LethalSemeiNotes/Editor/LethalSemeiNotesBuilder.cs:132)
+LethalSemeiTerrainBuilder:CreateScene(String, Boolean) (at Assets/LethalSemeiMaps/Editor/LethalSemeiSceneBuilder.cs:108)
+LethalSemeiTerrainBuilder:AutoBuild(String) (at Assets/LethalSemeiMaps/Editor/LethalSemeiSceneBuilder.cs:144)
+LethalSemeiAutoBuild:Check() (at Assets/LethalSemeiMaps/Editor/LethalSemeiAutoBuild.cs:35)
+UnityEditor.EditorApplication:Internal_CallDelayFunctions()
+
+[LethalSemei] база записок mine: 6 шт., финал после 5
+[LethalSemei] записки расставлены: 6 из 6 (маркеров было 6)
+[LethalSemei] проверка посадки: объектов 1709, висели 2, утонули 26, физика заморожена у 3
+[LethalSemei]   утонул 1,02 м: Декор (камни, ящики, бочки)/Камень
+[LethalSemei]   утонул 0,59 м: Декор (камни, ящики, бочки)/Камень
+[LethalSemei]   утонул 5,53 м: Декор (камни, ящики, бочки)/Скала
+[LethalSemei]   утонул 2,00 м: Декор (камни, ящики, бочки)/Камень
+[LethalSemei]   утонул 1,47 м: Декор (камни, ящики, бочки)/Камень
+[LethalSemei]   утонул 0,79 м: Декор (камни, ящики, бочки)/Камень
+[LethalSemei]   утонул 2,22 м: Декор (камни, ящики, бочки)/Камень
+[LethalSemei]   утонул 0,47 м: Декор (камни, ящики, бочки)/Камень
+[LethalSemei]   утонул 6,08 м: Декор (камни, ящики, бочки)/Скала
+[LethalSemei]   утонул 1,51 м: Декор (камни, ящики, бочки)/Камень
+[LethalSemei]   утонул 0,49 м: Декор (камни, ящики, бочки)/Камень
+[LethalSemei]   утонул 0,51 м: Декор (камни, ящики, бочки)/Камень
+[LethalSemei]   утонул 0,90 м: Декор (камни, ящики, бочки)/Камень
+[LethalSemei]   утонул 0,76 м: Декор (камни, ящики, бочки)/Камень
+[LethalSemei]   утонул 0,84 м: Декор (камни, ящики, бочки)/Ящики и бочки
+[LethalSemei]   висел 2,20 м: Декор (камни, ящики, бочки)/АЗС: свет в будке
+[LethalSemei]   висел 2,60 м: Декор (камни, ящики, бочки)/Магазин: лампа над входом
+[LethalSemei]   утонул -0,08 м: Декор (камни, ящики, бочки)/Фонарик у буханки (старт)
+[LethalSemei]   утонул -0,09 м: Декор (камни, ящики, бочки)/Фонарик у магазина
+[LethalSemei]   утонул -0,07 м: Декор (камни, ящики, бочки)/Фонарик в будке АЗС
+[LethalSemei]   утонул 0,44 м: Декор (камни, ящики, бочки)/Камни
+[LethalSemei]   утонул 0,05 м: Декор (камни, ящики, бочки)/Камни
+[LethalSemei]   утонул 0,05 м: Декор (камни, ящики, бочки)/Камни
+[LethalSemei]   утонул 0,40 м: Декор (камни, ящики, бочки)/Камни
+[LethalSemei]   утонул 0,78 м: Декор (камни, ящики, бочки)/Камни
+[LethalSemei]   утонул 0,60 м: Декор (камни, ящики, бочки)/Камни
+[LethalSemei]   утонул 0,85 м: Декор (камни, ящики, бочки)/Камни
+[LethalSemei]   утонул 0,42 м: Декор (камни, ящики, бочки)/Камни
+Warning: [LethalSemei] зомби не настроены: NPCSpawner=False, NetworkIdentity=True
+[LethalSemei] звуки окружения: 10
+Exception: NullReferenceException: Object reference not set to an instance of an object
+UnityEditor.EditorStyles.get_label () (at <f55519412ee942b8895d185c6d279cf0>:0)
+Mirror.NetworkInformationPreview+Styles..ctor () (at Assets/Mirror/Editor/NetworkInformationPreview.cs:25)
+Mirror.NetworkInformationPreview..ctor () (at Assets/Mirror/Editor/NetworkInformationPreview.cs:63)
+System.Reflection.RuntimeConstructorInfo.InternalInvoke (System.Object obj, System.Object[] parameters, System.Boolean wrapExceptions) (at <30d401bd7c3c4c30a2f2eb323f010622>:0)
+Rethrow as TargetInvocationException: Exception has been thrown by the target of an invocation.
+System.Reflection.RuntimeConstructorInfo.InternalInvoke (System.Object obj, System.Object[] parameters, System.Boolean wrapExceptions) (at <30d401bd7c3c4c30a2f2eb323f010622>:0)
+System.RuntimeType.CreateInstanceMono (System.Boolean nonPublic, System.Boolean wrapExceptions) (at <30d401bd7c3c4c30a2f2eb323f010622>:0)
+System.RuntimeType.CreateInstanceSlow (System.Boolean publicOnly, System.Boolean wrapExceptions, System.Boolean skipCheckThis, System.Boolean fillCache) (at <30d401bd7c3c4c30a2f2eb323f010622>:0)
+System.RuntimeType.CreateInstanceDefaultCtor (System.Boolean publicOnly, System.Boolean skipCheckThis, System.Boolean fillCache, System.Boolean wrapExceptions, System.Threading.StackCrawlMark& stackMark) (at <30d401bd7c3c4c30a2f2eb323f010622>:0)
+System.Activator.CreateInstance (System.Type type, System.Boolean nonPublic, System.Boolean wrapExceptions) (at <30d401bd7c3c4c30a2f2eb323f010622>:0)
+System.Activator.CreateInstance (System.Type type, System.Boolean nonPublic) (at <30d401bd7c3c4c30a2f2eb323f010622>:0)
+System.Activator.CreateInstance (System.Type type) (at <30d401bd7c3c4c30a2f2eb323f010622>:0)
+UnityEditor.PropertyEditor.GetPreviewsForType (UnityEditor.Editor editor) (at <f55519412ee942b8895d185c6d279cf0>:0)
+UnityEditor.PropertyEditor.CreatePreviewables () (at <f55519412ee942b8895d185c6d279cf0>:0)
+UnityEditor.PropertyEditor.RebuildContentsContainers () (at <f55519412ee942b8895d185c6d279cf0>:0)
+UnityEditor.InspectorWindow.RedrawFromNative () (at <f55519412ee942b8895d185c6d279cf0>:0)
+UnityEditor.AssetDatabase:CreateAsset(Object, String)
+LethalSemeiTerrainBuilder:BakeNavMesh(GameObject, String) (at Assets/LethalSemeiMaps/Editor/LethalSemeiSceneBuilder.cs:528)
+LethalSemeiTerrainBuilder:CreateScene(String, Boolean) (at Assets/LethalSemeiMaps/Editor/LethalSemeiSceneBuilder.cs:114)
+LethalSemeiTerrainBuilder:AutoBuild(String) (at Assets/LethalSemeiMaps/Editor/LethalSemeiSceneBuilder.cs:144)
+LethalSemeiAutoBuild:Check() (at Assets/LethalSemeiMaps/Editor/LethalSemeiAutoBuild.cs:35)
+UnityEditor.EditorApplication:Internal_CallDelayFunctions()
+
+[LethalSemei] Сцена готова: Assets/_Project/Scenes/Mine.unity. Укажите её как Online Scene у NetworkManager и добавьте Zombie3 и предметы в Registered Spawnable Prefabs.
+build seconds: 11,4
+markers struct: 13
+markers start: 1
+markers lair: 1
+markers capture: 1
+markers vantage: 2
+markers loot3: 2
+markers loot: 6
+markers loot2: 2
+markers loot1: 2
+markers enemy: 1
+markers note: 6
+markers patrol: 6
+markers zombie: 1
+markers rail: 138
+markers decor: 1696
+floating: Variant_mine/Постройки (заглушки)/Дом/main/mainHouse/q9:Mesh1 gap=3,3 size=(14.78, 4.21, 11.37)
+floating: Variant_mine/Постройки (заглушки)/Дом начальника рудника/main/mainHouse/q9:Mesh1 gap=3,3 size=(14.78, 4.21, 11.37)
+floating: Variant_mine/Постройки (заглушки)/Дом/main/mainHouse/q9:Mesh1 gap=3,3 size=(17.22, 4.21, 14.81)
+floating total: 3
+preview ok: preview_1_overview
+preview ok: preview_2_factory
+preview ok: preview_3_adit
+preview ok: preview_4_village
+preview ok: preview_5_ground_gas
+preview ok: preview_6_ground_shop
+preview ok: preview_7_ground_rails

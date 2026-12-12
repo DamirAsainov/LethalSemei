@@ -1984,6 +1984,11 @@ PrefabInstance:
       propertyPath: m_AnchoredPosition.y
       value: -100
       objectReference: {fileID: 0}
+    - target: {fileID: 8014488248182165134, guid: 0bdf4bd0cc9467549a2129f5b0809b11,
+        type: 3}
+      propertyPath: m_Lens.FarClipPlane
+      value: 4000
+      objectReference: {fileID: 0}
     - target: {fileID: 8670316174271499182, guid: 0bdf4bd0cc9467549a2129f5b0809b11,
         type: 3}
       propertyPath: m_LocalScale.x

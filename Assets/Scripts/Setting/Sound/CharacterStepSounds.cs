@@ -1,5 +1,4 @@
 ﻿using UnityEngine;
-using Cinemachine;
 
 namespace Setting.Sound
 {

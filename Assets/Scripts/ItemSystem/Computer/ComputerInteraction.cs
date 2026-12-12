@@ -1,5 +1,5 @@
 ﻿using System.Collections;
-using Cinemachine;
+
 using UnityEngine;
 using UnityEngine.EventSystems;
 
@@ -12,7 +12,7 @@ public class ComputerInteraction : MonoBehaviour, IInteractable
     [SerializeField] private UIKeyboardNavigation navigation;
 
     private Camera playerCamera;
-    private CinemachineBrain cinemachineBrain;
+    private Unity.Cinemachine.CinemachineBrain cinemachineBrain;
     private FirstPersonController playerControllerScript; // Скрипт движения
     private KeyCode exitKey = KeyCode.Escape;
 
@@ -43,7 +43,7 @@ public class ComputerInteraction : MonoBehaviour, IInteractable
     {
         playerCamera = playerCam;
         playerControllerScript = playerCam.GetComponentInParent<FirstPersonController>();
-        cinemachineBrain = playerCamera.GetComponent<CinemachineBrain>();
+        cinemachineBrain = playerCamera.GetComponent<Unity.Cinemachine.CinemachineBrain>();
         StartCoroutine(MoveToComputerView());
     }
 

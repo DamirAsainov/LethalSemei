@@ -1,5 +1,5 @@
 ﻿using System.Collections;
-using Cinemachine;
+
 using Mirror;
 using UnityEngine;
 
@@ -33,7 +33,7 @@ public class NetworkFirstPersonController : NetworkBehaviour, IDieable
     [SerializeField] private float slopeSpeed = 8f;
 
     [Header("Look Parameters")]
-    [SerializeField] public CinemachineVirtualCamera playerCamera;
+    [SerializeField] public Unity.Cinemachine.CinemachineVirtualCamera playerCamera;
     [SerializeField, Range(0, 10)] private float lookSpeedX = 2.0f;
     [SerializeField, Range(0, 10)] private float lookSpeedY = 2.0f;
     [SerializeField, Range(1, 180)] private float upperLookLimit = 80.0f;

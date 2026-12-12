@@ -114,7 +114,7 @@ namespace Transports
         {
             if (engineSound == null || rb == null) return;
 
-            float speed = rb.velocity.magnitude;
+            float speed = rb.linearVelocity.magnitude;
             engineSound.pitch = Mathf.Lerp(minPitch, maxPitch, speed * pitchSpeedFactor);
         }
 
@@ -156,7 +156,7 @@ namespace Transports
             foreach (WheelCollider wheel in steerWheels)
                 wheel.steerAngle = 0f;
 
-            rb.velocity = Vector3.zero;
+            rb.linearVelocity = Vector3.zero;
             rb.angularVelocity = Vector3.zero;
             rb.isKinematic = true;
         }

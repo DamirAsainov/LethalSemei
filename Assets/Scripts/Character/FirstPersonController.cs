@@ -1,6 +1,6 @@
 using System;
 using System.Collections;
-using Cinemachine;
+
 using UnityEngine;
 using Random = UnityEngine.Random;
 
@@ -36,7 +36,7 @@ public class FirstPersonController : MonoBehaviour, IDieable
 
 
     [Header("Look Parameters")] [SerializeField]
-    public CinemachineVirtualCamera playerCamera;
+    public Unity.Cinemachine.CinemachineVirtualCamera playerCamera;
 
     [SerializeField, Range(0, 10)] private float lookSpeedX = 2.0f;
     [SerializeField, Range(0, 10)] private float lookSpeedY = 2.0f;
