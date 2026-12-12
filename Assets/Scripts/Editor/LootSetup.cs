@@ -17,7 +17,7 @@ public static class LootSetup
     private const string ItemsFolder = "Assets/Prefabs/Items";
 
     [MenuItem("Mangilik/Setup Loot Prefabs")]
-    private static void SetupPrefabs()
+    public static void SetupPrefabs()
     {
         int changed = 0;
         foreach (string path in FindItemPrefabs())
@@ -63,7 +63,7 @@ public static class LootSetup
     }
 
     [MenuItem("Mangilik/Register Loot Prefabs In NetworkManager")]
-    private static void RegisterPrefabs()
+    public static void RegisterPrefabs()
     {
         NetworkManager manager = Object.FindAnyObjectByType<NetworkManager>();
         if (manager == null)
@@ -93,7 +93,7 @@ public static class LootSetup
         EditorUtility.DisplayDialog("Loot prefabs", $"Добавлено в NetworkManager: {added}. Сохраните сцену.", "OK");
     }
 
-    private static IEnumerable<string> FindItemPrefabs()
+    public static IEnumerable<string> FindItemPrefabs()
     {
         foreach (string guid in AssetDatabase.FindAssets("t:Prefab", new[] { ItemsFolder }))
         {

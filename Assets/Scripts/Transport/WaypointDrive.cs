@@ -9,6 +9,7 @@ namespace Transports
         [Header("Waypoints")] 
         [SerializeField] private List<Transform> waypoints;
         [SerializeField] private GameObject cam;
+        public GameObject Cam => cam;
 
         [Header("Transport Settings")]
         [SerializeField] private float motorTorque = 1200f;

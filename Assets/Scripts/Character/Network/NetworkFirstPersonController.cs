@@ -38,7 +38,8 @@ public class NetworkFirstPersonController : NetworkBehaviour, IDieable, IRecoilR
     [SerializeField, Range(0, 10)] private float lookSpeedY = 2.0f;
     [SerializeField, Range(1, 180)] private float upperLookLimit = 80.0f;
     [SerializeField, Range(1, 180)] private float lowerLookLimit = 80.0f;
-    [SerializeField] private Transform headTarget;
+    [SerializeField] private Transform headTarget;
+    public Transform HeadTarget => headTarget; // цель, за которой риг поворачивает голову
 
     [Header("Jumping")]
     [SerializeField] private float jumpForce = 8.0f;

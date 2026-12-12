@@ -503,6 +503,7 @@ GameObject:
   - component: {fileID: 3720573794947322573}
   - component: {fileID: 4008944435499784690}
   - component: {fileID: 8859503548902034688}
+  - component: {fileID: 7203911554418830001}
   m_Layer: 0
   m_Name: Character V4
   m_TagString: Untagged
@@ -549,13 +550,13 @@ CharacterController:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Height: 1.86
+  m_Height: 2
   m_Radius: 0.33
   m_SlopeLimit: 45
   m_StepOffset: 0.3
   m_SkinWidth: 0.0001
   m_MinMoveDistance: 0.001
-  m_Center: {x: 0, y: 0, z: 0}
+  m_Center: {x: 0, y: 1.96, z: 0}
 --- !u!82 &9103066456348731753
 AudioSource:
   m_ObjectHideFlags: 0
@@ -5686,3 +5687,19 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e0b3e78822c18364d8b6441bbff5c6c1, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+--- !u!114 &7203911554418830001
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5190392068012011818}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fc52c79cca654cc2a5d514efc1f756eb, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  syncDirection: 0
+  syncMode: 0
+  syncInterval: 0
+  seat: 0

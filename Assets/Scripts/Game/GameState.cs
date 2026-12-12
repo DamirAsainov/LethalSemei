@@ -1,4 +1,5 @@
 using System;
+using System.Collections.Generic;
 using Mirror;
 using UnityEngine;
 
@@ -41,6 +42,48 @@ namespace MangilikDays.Core
         [SyncVar(hook = nameof(OnPhaseChanged))] private DayPhase phase = DayPhase.Lobby;
         [SyncVar(hook = nameof(OnZoneChanged))] private ZoneType zone = ZoneType.Light;
         [SyncVar(hook = nameof(OnPlayerCountChanged))] private int playerCount;
+
+        [Header("Economy")]
+        [SyncVar] private int fuel;              // литры в баке
+        [SyncVar] private int money;             // тенге, только с чёрного рынка
+        [SyncVar] private int quotaCollected;    // сданная радиация
+        // shortcut: одна квота на всю игру, квота по зонам и дням появится на этапе 3
+        [SyncVar] private int quotaNeeded = 300;
+
+        /// <summary>Спрос на чёрном рынке по имени предмета. Нет записи - обычная цена.</summary>
+        public readonly SyncDictionary<string, float> Demand = new SyncDictionary<string, float>();
+
+        public int Fuel => fuel;
+        public int Money => money;
+        public int QuotaCollected => quotaCollected;
+        public int QuotaNeeded => quotaNeeded;
+
+        public float DemandFor(string itemName) => Demand.TryGetValue(itemName, out float d) ? d : 1f;
+        public static int SaleValue(int price, float demand) => Mathf.RoundToInt(price * demand);
+        // Каждая проданная вещь сбивает цену на следующие такие же.
+        public static float DemandAfterSale(float demand) => Mathf.Max(0.5f, demand * 0.9f);
+
+        [Server]
+        public void ServerAddFuel(int liters) => fuel += liters;
+
+        [Server]
+        public void ServerAddQuota(int radiation) => quotaCollected += radiation;
+
+        [Server]
+        public void ServerSell(string itemName, int price)
+        {
+            float demand = DemandFor(itemName);
+            money += SaleValue(price, demand);
+            Demand[itemName] = DemandAfterSale(demand);
+        }
+
+        // Новый день - новые цены.
+        [Server]
+        private void ServerRerollDemand()
+        {
+            foreach (string itemName in new List<string>(Demand.Keys))
+                Demand[itemName] = UnityEngine.Random.Range(0.8f, 1.2f);
+        }
 
         public int Day => day;
         public DayPhase Phase => phase;
@@ -108,6 +151,7 @@ namespace MangilikDays.Core
                     break;
                 case DayPhase.Night:
                     day++;
+                    ServerRerollDemand();
                     phase = DayPhase.Planning;
                     break;
                 default:

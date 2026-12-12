@@ -492,7 +492,6 @@ GameObject:
   - component: {fileID: 6477247277019439008}
   - component: {fileID: 3720573794947322573}
   - component: {fileID: 4008944435499784690}
-  - component: {fileID: 7507493467066285690}
   - component: {fileID: 7193516202494270385}
   - component: {fileID: 6019419711354766767}
   m_Layer: 0
@@ -752,35 +751,6 @@ MonoBehaviour:
   hitVFX: {fileID: 5238538877814813142, guid: 47096eff328e11a418ace7db2d72aa97, type: 3}
   animator: {fileID: 5927093223636383542}
   ragdoll: {fileID: 1001046624943213039}
---- !u!114 &7507493467066285690
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 5190392068012011818}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 3c390d16be80bb44eac305842321fef1, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  inventorySlots:
-  - {fileID: 5676880831305119518}
-  - {fileID: 238964898669589585}
-  - {fileID: 4320863542195812185}
-  - {fileID: 4425818968451296895}
-  currentItem: 0
-  cameraTransform: {fileID: 821493397050903686}
-  animController: {fileID: 6019419711354766767}
-  itemHolder: {fileID: 3513220989244231297}
-  rightHand: {fileID: 725328063362382763}
-  rightHandRig: {fileID: 1340254187764833171}
-  pickableLayer:
-    serializedVersion: 2
-    m_Bits: 131071
-  throwKey: 103
-  pickUpKey: 101
-  pickUpDistance: 2
 --- !u!114 &7193516202494270385
 MonoBehaviour:
   m_ObjectHideFlags: 0

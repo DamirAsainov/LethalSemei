@@ -13,8 +13,18 @@ public class PlayerInteraction : MonoBehaviour
         interactionText.gameObject.SetActive(false); // Скрываем текст при старте
     }
 
+    // Выключают на время поездки: текст по умолчанию из префаба не должен висеть на экране
+    private void OnDisable()
+    {
+        if (interactionText != null) interactionText.gameObject.SetActive(false);
+    }
+
     private void Update()
     {
+        // Копии чужих игроков не должны реагировать на нашу клавиатуру
+        var identity = GetComponentInParent<Mirror.NetworkIdentity>();
+        if (identity != null && !identity.isLocalPlayer) return;
+
         Ray ray = new Ray(playerCamera.transform.position, playerCamera.transform.forward);
         RaycastHit hit;
         Vector3 rayOrigin = playerCamera.transform.position;

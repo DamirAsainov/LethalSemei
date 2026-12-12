@@ -199,7 +199,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c5e1dc532bcb41949b58bc4f2abfbb7e, type: 3}
   m_Name: LensDistortion
   m_EditorClassIdentifier: 
-  active: 0
+  active: 1
   intensity:
     m_OverrideState: 1
     m_Value: -0.25
@@ -227,13 +227,13 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 66f335fb1ffd8684294ad653bf1c7564, type: 3}
   m_Name: ColorAdjustments
   m_EditorClassIdentifier: 
-  active: 1
+  active: 0
   postExposure:
     m_OverrideState: 0
     m_Value: 0
   contrast:
     m_OverrideState: 1
-    m_Value: 57.6
+    m_Value: 10
   colorFilter:
     m_OverrideState: 0
     m_Value: {r: 2.739136, g: 1.1796546, b: 0.5323225, a: 0}
@@ -304,10 +304,10 @@ MonoBehaviour:
     m_Value: {x: 0.5, y: 0.5}
   intensity:
     m_OverrideState: 1
-    m_Value: 0.481
+    m_Value: 0.441
   smoothness:
     m_OverrideState: 1
-    m_Value: 0.262
+    m_Value: 0.296
   rounded:
     m_OverrideState: 0
     m_Value: 0
@@ -592,7 +592,7 @@ MonoBehaviour:
     m_Value: 8
   intensity:
     m_OverrideState: 1
-    m_Value: 0.332
+    m_Value: 0.34
   response:
     m_OverrideState: 1
     m_Value: 0.932

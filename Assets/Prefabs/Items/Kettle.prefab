@@ -76,23 +76,22 @@ PrefabInstance:
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 100000, guid: d2869bfcb17962c42802809e8a9b2ffb,
-        type: 3}
+    - targetCorrespondingSourceObject: {fileID: 100000, guid: d2869bfcb17962c42802809e8a9b2ffb, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1372440288802734539}
-    - targetCorrespondingSourceObject: {fileID: 100000, guid: d2869bfcb17962c42802809e8a9b2ffb,
-        type: 3}
+    - targetCorrespondingSourceObject: {fileID: 100000, guid: d2869bfcb17962c42802809e8a9b2ffb, type: 3}
       insertIndex: -1
       addedObject: {fileID: 237201691695234517}
-    - targetCorrespondingSourceObject: {fileID: 100000, guid: d2869bfcb17962c42802809e8a9b2ffb,
-        type: 3}
+    - targetCorrespondingSourceObject: {fileID: 100000, guid: d2869bfcb17962c42802809e8a9b2ffb, type: 3}
       insertIndex: -1
       addedObject: {fileID: -6776462352582069850}
+    - targetCorrespondingSourceObject: {fileID: 100000, guid: d2869bfcb17962c42802809e8a9b2ffb, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 7147475322833341938}
   m_SourcePrefab: {fileID: 100100000, guid: d2869bfcb17962c42802809e8a9b2ffb, type: 3}
 --- !u!1 &742065065763267602 stripped
 GameObject:
-  m_CorrespondingSourceObject: {fileID: 100000, guid: d2869bfcb17962c42802809e8a9b2ffb,
-    type: 3}
+  m_CorrespondingSourceObject: {fileID: 100000, guid: d2869bfcb17962c42802809e8a9b2ffb, type: 3}
   m_PrefabInstance: {fileID: 742065065763168946}
   m_PrefabAsset: {fileID: 0}
 --- !u!65 &1372440288802734539
@@ -128,13 +127,18 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1fa81fd6b7f03fe4dbf5885bdb0116f5, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  syncDirection: 0
+  syncMode: 0
+  syncInterval: 0
   itemSO: {fileID: 11400000, guid: 6f4f316501826f0428cc28d5f76e969a, type: 2}
   rb: {fileID: 0}
   characterAnimController: {fileID: 0}
   isIntreactable: 1
   onTheShowcase: 0
-  price: 0
+  fuel: 0
   radiation: 0
+  price: 0
+  spawnDepth: -1
 --- !u!114 &-6776462352582069850
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -148,7 +152,45 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   sceneId: 0
-  _assetId: 186333608
+  _assetId: 3589124903
   serverOnly: 0
   visibility: 0
   hasSpawned: 0
+--- !u!114 &7147475322833341938
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 742065065763267602}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8ff3ba0becae47b8b9381191598957c8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Mirror.Components::Mirror.NetworkTransformReliable
+  syncDirection: 0
+  syncMode: 0
+  syncInterval: 0
+  target: {fileID: 742065065763305522}
+  syncPosition: 1
+  syncRotation: 1
+  syncScale: 0
+  onlySyncOnChange: 1
+  compressRotation: 1
+  interpolatePosition: 1
+  interpolateRotation: 1
+  interpolateScale: 1
+  coordinateSpace: 0
+  timelineOffset: 1
+  showGizmos: 0
+  showOverlay: 0
+  overlayColor: {r: 0, g: 0, b: 0, a: 0.5}
+  onlySyncOnChangeCorrectionMultiplier: 2
+  rotationSensitivity: 0.01
+  positionPrecision: 0.01
+  scalePrecision: 0.01
+--- !u!4 &742065065763305522 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 400000, guid: d2869bfcb17962c42802809e8a9b2ffb, type: 3}
+  m_PrefabInstance: {fileID: 742065065763168946}
+  m_PrefabAsset: {fileID: 0}

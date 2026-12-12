@@ -18,7 +18,7 @@ namespace MangilikDays.Core
             if (!NetworkClient.active) return;
 
             GameState state = GameState.Instance;
-            GUILayout.BeginArea(new Rect(10, 10, 260, 140), GUI.skin.box);
+            GUILayout.BeginArea(new Rect(10, 10, 260, 180), GUI.skin.box);
 
             if (state == null)
             {
@@ -28,6 +28,9 @@ namespace MangilikDays.Core
             {
                 GUILayout.Label($"День {state.Day}  |  Фаза: {state.Phase}");
                 GUILayout.Label($"Зона: {state.Zone}  |  Игроки: {state.PlayerCount}/{state.MaxPlayers}");
+
+                GUILayout.Label($"Бак: {state.Fuel} л  |  Тенге: {state.Money}");
+                GUILayout.Label($"Квота: {state.QuotaCollected} / {state.QuotaNeeded}");
 
                 if (NetworkServer.activeHost)
                 {

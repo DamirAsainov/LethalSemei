@@ -13,7 +13,7 @@ public class CityGenerator : MonoBehaviour
         GenerateCityGrid();
     }
 
-    private void GenerateCityGrid()
+    public void GenerateCityGrid()
     {
         float currentZ = 0;
 
